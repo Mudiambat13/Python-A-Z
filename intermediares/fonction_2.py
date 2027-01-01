@@ -1,4 +1,5 @@
-def Salutation (message) :
-   print(message) 
+def salutation(message):
+    print(message)
 
-Salutation(message)
+
+salutation('Bonjour tout le monde')
