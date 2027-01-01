@@ -5,7 +5,8 @@ multiplication = a*b
 addition = a+b
 soustraction = a-b
 division = a/b
-racine_carrer = a**3
+puissance = a**3          # a au cube
+racine_carree = a**0.5    # racine carrée
 
 # print(multiplication, division, soustraction, addition)
-print(racine_carrer)
+print(puissance, racine_carree)
